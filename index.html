@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Thư Viện Ảnh Tương Tác</h1>
+        <h2>Di chuột hoặc dùng phím Tab để xem ảnh lớn</h2>
+    </header>
+
+    <div id="image">
+        Hover over an image below to display here.
+    </div>
+
+    <div class="gallery">
+        <img class="preview" alt="Cánh đồng hoa hướng dương dưới ánh nắng" src="https://images.unsplash.com/photo-1597848212624-a19eb35e2651?w=500" onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+        
+        <img class="preview" alt="Sóng biển đánh vào rặng đá lúc hoàng hôn" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500" onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+        
+        <img class="preview" alt="Rừng thông mờ sương buổi sớm" src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=500" onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+        
+        <img class="preview" alt="Thành phố lên đèn rực rỡ về đêm" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=500" onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+        
+        <img class="preview" alt="Chú mèo con đang ngủ ngon lành" src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=500" onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+        
+        <img class="preview" alt="Dãy núi tuyết hùng vĩ dưới bầu trời xanh" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500" onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

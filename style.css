@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 { margin-bottom: 5px; }
+h2 { color: #555; font-size: 1.1rem; margin-top: 0; margin-bottom: 20px; }
+
+#image {
+    width: 85%;
+    height: 400px;
+    border: 5px solid #333;
+    margin: 0 auto 20px auto;
+    background-color: #8e8e8e;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 2px 2px 4px #000000;
+    border-radius: 8px;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.preview {
+    width: 120px;
+    height: 120px;
+    border: 3px solid #ccc;
+    cursor: pointer;
+    object-fit: cover;
+    border-radius: 4px;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+/* Hiệu ứng khi di chuột qua */
+.preview:hover {
+    transform: scale(1.05);
+    border-color: #333;
+}
+
+/* QUAN TRỌNG: Tạo viền nổi bật để biết phím Tab đang đứng ở ảnh nào (Đạt điểm chuẩn aXe/WAVE) */
+.preview:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 10px #007bff;
+    transform: scale(1.05);
+}
